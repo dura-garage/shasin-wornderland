@@ -1,0 +1,1741 @@
+[
+ {
+  "id": "math-count",
+  "subject": "math",
+  "level": 1,
+  "type": "quiz",
+  "title": [
+   "Count the Fruits",
+   "फलफूल गन"
+  ],
+  "help": [
+   "Tap the right answer.",
+   "सही उत्तर थिच।"
+  ],
+  "questions": [
+   {
+    "q": [
+     "How many apples? 🍎🍎🍎",
+     "कति वटा स्याउ? 🍎🍎🍎"
+    ],
+    "options": [
+     [
+      "2",
+      "2"
+     ],
+     [
+      "3",
+      "3"
+     ],
+     [
+      "4",
+      "4"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "There are 3 apples.",
+     "३ वटा स्याउ छन्।"
+    ]
+   },
+   {
+    "q": [
+     "How many bananas? 🍌🍌🍌🍌🍌",
+     "कति वटा केरा? 🍌🍌🍌🍌🍌"
+    ],
+    "options": [
+     [
+      "5",
+      "5"
+     ],
+     [
+      "4",
+      "4"
+     ],
+     [
+      "6",
+      "6"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "There are 5 bananas.",
+     "५ वटा केरा छन्।"
+    ]
+   },
+   {
+    "q": [
+     "2 + 2 = ?",
+     "२ + २ = ?"
+    ],
+    "options": [
+     [
+      "3",
+      "3"
+     ],
+     [
+      "5",
+      "5"
+     ],
+     [
+      "4",
+      "4"
+     ]
+    ],
+    "answer": 2,
+    "why": [
+     "Two and two make four.",
+     "दुई र दुई जोड्दा चार हुन्छ।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "math-match",
+  "subject": "math",
+  "level": 1,
+  "type": "matching",
+  "title": [
+   "Number Friends",
+   "अङ्क साथी"
+  ],
+  "help": [
+   "Tap one card on each side to make a pair.",
+   "दुवैतिरबाट एक-एक कार्ड थिचेर जोडी मिलाऊ।"
+  ],
+  "pairs": [
+   [
+    [
+     "1",
+     "1"
+    ],
+    [
+     "⭐",
+     "⭐"
+    ]
+   ],
+   [
+    [
+     "2",
+     "2"
+    ],
+    [
+     "⭐⭐",
+     "⭐⭐"
+    ]
+   ],
+   [
+    [
+     "3",
+     "3"
+    ],
+    [
+     "⭐⭐⭐",
+     "⭐⭐⭐"
+    ]
+   ],
+   [
+    [
+     "4",
+     "4"
+    ],
+    [
+     "⭐⭐⭐⭐",
+     "⭐⭐⭐⭐"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "math-sort",
+  "subject": "math",
+  "level": 2,
+  "type": "sorting",
+  "title": [
+   "Odd or Even",
+   "बिजोर कि जोर"
+  ],
+  "help": [
+   "Pick a thing, then tap its group.",
+   "एउटा वस्तु छान, अनि त्यसको समूह थिच।"
+  ],
+  "bins": [
+   [
+    "Odd",
+    "बिजोर"
+   ],
+   [
+    "Even",
+    "जोर"
+   ]
+  ],
+  "items": [
+   {
+    "label": [
+     "3",
+     "3"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "4",
+     "4"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "7",
+     "7"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "10",
+     "10"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "12",
+     "12"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "9",
+     "9"
+    ],
+    "bin": 0
+   }
+  ]
+ },
+ {
+  "id": "math-pattern",
+  "subject": "math",
+  "level": 2,
+  "type": "pattern",
+  "title": [
+   "Number Patterns",
+   "अङ्कको ढाँचा"
+  ],
+  "help": [
+   "What comes next?",
+   "अब के आउँछ?"
+  ],
+  "rounds": [
+   {
+    "seq": [
+     "2",
+     "4",
+     "6"
+    ],
+    "options": [
+     "7",
+     "8",
+     "9"
+    ],
+    "answer": 1,
+    "hint": [
+     "Add 2 each time.",
+     "हरेक पटक २ थप।"
+    ]
+   },
+   {
+    "seq": [
+     "🔴",
+     "🔵",
+     "🔴"
+    ],
+    "options": [
+     "🔵",
+     "🔴",
+     "🟢"
+    ],
+    "answer": 0,
+    "hint": [
+     "The colours take turns.",
+     "रङहरू पालैपालो आउँछन्।"
+    ]
+   },
+   {
+    "seq": [
+     "5",
+     "10",
+     "15"
+    ],
+    "options": [
+     "16",
+     "25",
+     "20"
+    ],
+    "answer": 2,
+    "hint": [
+     "Count in fives.",
+     "पाँच-पाँच गरी गन।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "math-word",
+  "subject": "math",
+  "level": 3,
+  "type": "word",
+  "title": [
+   "Shape Names",
+   "आकारका नाम"
+  ],
+  "help": [
+   "Tap the letters in order.",
+   "अक्षरहरू क्रमैसँग थिच।"
+  ],
+  "words": [
+   {
+    "clue": [
+     "🔵 Round shape",
+     "🔵 गोलो आकार"
+    ],
+    "units": [
+     "C",
+     "I",
+     "R",
+     "C",
+     "L",
+     "E"
+    ]
+   },
+   {
+    "clue": [
+     "🟥 Four equal sides",
+     "🟥 चार बराबर भुजा"
+    ],
+    "units": [
+     "S",
+     "Q",
+     "U",
+     "A",
+     "R",
+     "E"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sci-sort",
+  "subject": "science",
+  "level": 1,
+  "type": "sorting",
+  "title": [
+   "Living or Not?",
+   "सजीव कि निर्जीव?"
+  ],
+  "help": [
+   "Pick a thing, then tap its group.",
+   "एउटा वस्तु छान, अनि त्यसको समूह थिच।"
+  ],
+  "bins": [
+   [
+    "Living",
+    "सजीव"
+   ],
+   [
+    "Non-living",
+    "निर्जीव"
+   ]
+  ],
+  "items": [
+   {
+    "label": [
+     "🐶 Dog",
+     "🐶 कुकुर"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "🪨 Stone",
+     "🪨 ढुङ्गा"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "🌱 Plant",
+     "🌱 बिरुवा"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "🪑 Chair",
+     "🪑 कुर्सी"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "🐟 Fish",
+     "🐟 माछा"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "📕 Book",
+     "📕 किताब"
+    ],
+    "bin": 1
+   }
+  ]
+ },
+ {
+  "id": "sci-match",
+  "subject": "science",
+  "level": 1,
+  "type": "matching",
+  "title": [
+   "Five Senses",
+   "पाँच इन्द्रिय"
+  ],
+  "help": [
+   "Tap one card on each side to make a pair.",
+   "दुवैतिरबाट एक-एक कार्ड थिचेर जोडी मिलाऊ।"
+  ],
+  "pairs": [
+   [
+    [
+     "👁️ Eyes",
+     "👁️ आँखा"
+    ],
+    [
+     "See",
+     "हेर्नु"
+    ]
+   ],
+   [
+    [
+     "👂 Ears",
+     "👂 कान"
+    ],
+    [
+     "Hear",
+     "सुन्नु"
+    ]
+   ],
+   [
+    [
+     "👃 Nose",
+     "👃 नाक"
+    ],
+    [
+     "Smell",
+     "सुँघ्नु"
+    ]
+   ],
+   [
+    [
+     "👅 Tongue",
+     "👅 जिब्रो"
+    ],
+    [
+     "Taste",
+     "स्वाद लिनु"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "sci-quiz",
+  "subject": "science",
+  "level": 2,
+  "type": "quiz",
+  "title": [
+   "Solid, Liquid, Gas",
+   "ठोस, तरल, ग्यास"
+  ],
+  "help": [
+   "Tap the right answer.",
+   "सही उत्तर थिच।"
+  ],
+  "questions": [
+   {
+    "q": [
+     "Which one is a liquid?",
+     "कुन तरल हो?"
+    ],
+    "options": [
+     [
+      "Stone",
+      "ढुङ्गा"
+     ],
+     [
+      "Milk",
+      "दूध"
+     ],
+     [
+      "Air",
+      "हावा"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "Milk flows and takes the shape of its cup.",
+     "दूध बग्छ र भाँडाको आकार लिन्छ।"
+    ]
+   },
+   {
+    "q": [
+     "What does ice become when it melts?",
+     "बरफ पग्लिँदा के हुन्छ?"
+    ],
+    "options": [
+     [
+      "Water",
+      "पानी"
+     ],
+     [
+      "Sand",
+      "बालुवा"
+     ],
+     [
+      "Wood",
+      "काठ"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "Warm ice turns into water.",
+     "तातो पाउँदा बरफ पानी हुन्छ।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sci-pattern",
+  "subject": "science",
+  "level": 2,
+  "type": "pattern",
+  "title": [
+   "Weather Patterns",
+   "मौसमको ढाँचा"
+  ],
+  "help": [
+   "What comes next?",
+   "अब के आउँछ?"
+  ],
+  "rounds": [
+   {
+    "seq": [
+     "☀️",
+     "🌧️",
+     "☀️"
+    ],
+    "options": [
+     "❄️",
+     "🌧️",
+     "🌈"
+    ],
+    "answer": 1,
+    "hint": [
+     "Sun and rain take turns.",
+     "घाम र पानी पालैपालो।"
+    ]
+   },
+   {
+    "seq": [
+     "🌑",
+     "🌓",
+     "🌕"
+    ],
+    "options": [
+     "🌗",
+     "☀️",
+     "⭐"
+    ],
+    "answer": 0,
+    "hint": [
+     "Watch the moon change.",
+     "चन्द्रमा कसरी बदलिन्छ, हेर।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "sci-word",
+  "subject": "science",
+  "level": 3,
+  "type": "word",
+  "title": [
+   "Water Words",
+   "पानीका शब्द"
+  ],
+  "help": [
+   "Tap the letters in order.",
+   "अक्षरहरू क्रमैसँग थिच।"
+  ],
+  "words": [
+   {
+    "clue": [
+     "🌧️ Water falling from clouds",
+     "🌧️ बादलबाट खस्ने पानी"
+    ],
+    "units": [
+     "R",
+     "A",
+     "I",
+     "N"
+    ]
+   },
+   {
+    "clue": [
+     "☁️ Floats in the sky",
+     "☁️ आकाशमा तैरिन्छ"
+    ],
+    "units": [
+     "C",
+     "L",
+     "O",
+     "U",
+     "D"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "phy-sort",
+  "subject": "physics",
+  "level": 1,
+  "type": "sorting",
+  "title": [
+   "Push or Pull?",
+   "धकेल्ने कि तान्ने?"
+  ],
+  "help": [
+   "Pick a thing, then tap its group.",
+   "एउटा वस्तु छान, अनि त्यसको समूह थिच।"
+  ],
+  "bins": [
+   [
+    "Push",
+    "धकेल्ने"
+   ],
+   [
+    "Pull",
+    "तान्ने"
+   ]
+  ],
+  "items": [
+   {
+    "label": [
+     "⚽ Kick a ball",
+     "⚽ बल हान्नु"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "🪢 Tug a rope",
+     "🪢 डोरी तान्नु"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "🛒 Move a cart ahead",
+     "🛒 गाडा अगाडि सार्नु"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "🗄️ Open a drawer",
+     "🗄️ घर्रा खोल्नु"
+    ],
+    "bin": 1
+   }
+  ]
+ },
+ {
+  "id": "phy-match",
+  "subject": "physics",
+  "level": 2,
+  "type": "matching",
+  "title": [
+   "Simple Machines",
+   "सरल यन्त्र"
+  ],
+  "help": [
+   "Tap one card on each side to make a pair.",
+   "दुवैतिरबाट एक-एक कार्ड थिचेर जोडी मिलाऊ।"
+  ],
+  "pairs": [
+   [
+    [
+     "🛝 Slide",
+     "🛝 चिप्लेटी"
+    ],
+    [
+     "Ramp",
+     "भिरालो सतह"
+    ]
+   ],
+   [
+    [
+     "⚖️ Seesaw",
+     "⚖️ ढिकीच्याउँ"
+    ],
+    [
+     "Lever",
+     "उत्तोलक"
+    ]
+   ],
+   [
+    [
+     "🚲 Bicycle",
+     "🚲 साइकल"
+    ],
+    [
+     "Wheel",
+     "पाङ्ग्रा"
+    ]
+   ],
+   [
+    [
+     "🪓 Axe",
+     "🪓 बन्चरो"
+    ],
+    [
+     "Wedge",
+     "फेसो"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "phy-quiz",
+  "subject": "physics",
+  "level": 2,
+  "type": "quiz",
+  "title": [
+   "Gravity and Friction",
+   "गुरुत्व र घर्षण"
+  ],
+  "help": [
+   "Tap the right answer.",
+   "सही उत्तर थिच।"
+  ],
+  "questions": [
+   {
+    "q": [
+     "What pulls a ball down to the ground?",
+     "बललाई भुइँतिर के तान्छ?"
+    ],
+    "options": [
+     [
+      "Gravity",
+      "गुरुत्वाकर्षण"
+     ],
+     [
+      "Light",
+      "प्रकाश"
+     ],
+     [
+      "Sound",
+      "ध्वनि"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "Gravity pulls things towards the Earth.",
+     "गुरुत्वाकर्षणले वस्तुलाई पृथ्वीतिर तान्छ।"
+    ]
+   },
+   {
+    "q": [
+     "Where is it easiest to slide?",
+     "कहाँ चिप्लिन सबैभन्दा सजिलो हुन्छ?"
+    ],
+    "options": [
+     [
+      "Grass",
+      "घाँस"
+     ],
+     [
+      "Ice",
+      "बरफ"
+     ],
+     [
+      "Sand",
+      "बालुवा"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "Ice has very little friction.",
+     "बरफमा घर्षण धेरै कम हुन्छ।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "phy-pattern",
+  "subject": "physics",
+  "level": 2,
+  "type": "pattern",
+  "title": [
+   "Loud and Soft",
+   "ठूलो र सानो आवाज"
+  ],
+  "help": [
+   "What comes next?",
+   "अब के आउँछ?"
+  ],
+  "rounds": [
+   {
+    "seq": [
+     "🔊",
+     "🔈",
+     "🔊"
+    ],
+    "options": [
+     "🔇",
+     "🔊",
+     "🔈"
+    ],
+    "answer": 2,
+    "hint": [
+     "Loud, soft, loud…",
+     "ठूलो, सानो, ठूलो…"
+    ]
+   },
+   {
+    "seq": [
+     "💡",
+     "⚫",
+     "⚫",
+     "💡",
+     "⚫"
+    ],
+    "options": [
+     "⚫",
+     "💡",
+     "🔥"
+    ],
+    "answer": 0,
+    "hint": [
+     "One light, two dark.",
+     "एक पटक उज्यालो, दुई पटक अँध्यारो।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "phy-word",
+  "subject": "physics",
+  "level": 3,
+  "type": "word",
+  "title": [
+   "Force Words",
+   "बलका शब्द"
+  ],
+  "help": [
+   "Tap the letters in order.",
+   "अक्षरहरू क्रमैसँग थिच।"
+  ],
+  "words": [
+   {
+    "clue": [
+     "🧲 Pulls iron",
+     "🧲 फलाम तान्छ"
+    ],
+    "units": [
+     "M",
+     "A",
+     "G",
+     "N",
+     "E",
+     "T"
+    ]
+   },
+   {
+    "clue": [
+     "🔥 What a fire gives to warm you",
+     "🔥 आगोले न्यानो पार्न के दिन्छ"
+    ],
+    "units": [
+     "H",
+     "E",
+     "A",
+     "T"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bio-match",
+  "subject": "biology",
+  "level": 1,
+  "type": "matching",
+  "title": [
+   "Animal Homes",
+   "जनावरको घर"
+  ],
+  "help": [
+   "Tap one card on each side to make a pair.",
+   "दुवैतिरबाट एक-एक कार्ड थिचेर जोडी मिलाऊ।"
+  ],
+  "pairs": [
+   [
+    [
+     "🐦 Bird",
+     "🐦 चरा"
+    ],
+    [
+     "Nest",
+     "गुँड"
+    ]
+   ],
+   [
+    [
+     "🐝 Bee",
+     "🐝 मौरी"
+    ],
+    [
+     "Hive",
+     "घार"
+    ]
+   ],
+   [
+    [
+     "🐟 Fish",
+     "🐟 माछा"
+    ],
+    [
+     "Water",
+     "पानी"
+    ]
+   ],
+   [
+    [
+     "🐄 Cow",
+     "🐄 गाई"
+    ],
+    [
+     "Shed",
+     "गोठ"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "bio-quiz",
+  "subject": "biology",
+  "level": 1,
+  "type": "quiz",
+  "title": [
+   "Parts of a Plant",
+   "बिरुवाका भाग"
+  ],
+  "help": [
+   "Tap the right answer.",
+   "सही उत्तर थिच।"
+  ],
+  "questions": [
+   {
+    "q": [
+     "Which part drinks water from the soil?",
+     "माटोबाट पानी कुन भागले सोस्छ?"
+    ],
+    "options": [
+     [
+      "Root",
+      "जरा"
+     ],
+     [
+      "Flower",
+      "फूल"
+     ],
+     [
+      "Leaf",
+      "पात"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "Roots take in water.",
+     "जराले पानी सोस्छ।"
+    ]
+   },
+   {
+    "q": [
+     "Which part makes food for the plant?",
+     "बिरुवाको खाना कुन भागले बनाउँछ?"
+    ],
+    "options": [
+     [
+      "Root",
+      "जरा"
+     ],
+     [
+      "Leaf",
+      "पात"
+     ],
+     [
+      "Seed",
+      "बीउ"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "Leaves make food using sunlight.",
+     "पातले घामको मद्दतले खाना बनाउँछ।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bio-sort",
+  "subject": "biology",
+  "level": 2,
+  "type": "sorting",
+  "title": [
+   "Land or Water?",
+   "जमिन कि पानी?"
+  ],
+  "help": [
+   "Pick a thing, then tap its group.",
+   "एउटा वस्तु छान, अनि त्यसको समूह थिच।"
+  ],
+  "bins": [
+   [
+    "Land",
+    "जमिन"
+   ],
+   [
+    "Water",
+    "पानी"
+   ]
+  ],
+  "items": [
+   {
+    "label": [
+     "🐘 Elephant",
+     "🐘 हात्ती"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "🐙 Octopus",
+     "🐙 अक्टोपस"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "🐅 Tiger",
+     "🐅 बाघ"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "🐬 Dolphin",
+     "🐬 डल्फिन"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "🐐 Goat",
+     "🐐 बाख्रा"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "🦈 Shark",
+     "🦈 सार्क"
+    ],
+    "bin": 1
+   }
+  ]
+ },
+ {
+  "id": "bio-pattern",
+  "subject": "biology",
+  "level": 2,
+  "type": "pattern",
+  "title": [
+   "Life Cycles",
+   "जीवन चक्र"
+  ],
+  "help": [
+   "What comes next?",
+   "अब के आउँछ?"
+  ],
+  "rounds": [
+   {
+    "seq": [
+     "🥚",
+     "🐛",
+     "🛌"
+    ],
+    "options": [
+     "🦋",
+     "🐝",
+     "🐦"
+    ],
+    "answer": 0,
+    "hint": [
+     "A caterpillar rests, then changes.",
+     "झुसिल्किरा आराम गरेपछि बदलिन्छ।"
+    ]
+   },
+   {
+    "seq": [
+     "🌰",
+     "🌱",
+     "🌿"
+    ],
+    "options": [
+     "🌰",
+     "🌳",
+     "🪨"
+    ],
+    "answer": 1,
+    "hint": [
+     "The plant keeps growing.",
+     "बिरुवा बढ्दै जान्छ।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "bio-word",
+  "subject": "biology",
+  "level": 3,
+  "type": "word",
+  "title": [
+   "Body Words",
+   "शरीरका शब्द"
+  ],
+  "help": [
+   "Tap the letters in order.",
+   "अक्षरहरू क्रमैसँग थिच।"
+  ],
+  "words": [
+   {
+    "clue": [
+     "❤️ Pumps blood",
+     "❤️ रगत पम्प गर्छ"
+    ],
+    "units": [
+     "H",
+     "E",
+     "A",
+     "R",
+     "T"
+    ]
+   },
+   {
+    "clue": [
+     "🧠 Helps you think",
+     "🧠 सोच्न मद्दत गर्छ"
+    ],
+    "units": [
+     "B",
+     "R",
+     "A",
+     "I",
+     "N"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nep-match",
+  "subject": "nepali",
+  "level": 1,
+  "type": "matching",
+  "title": [
+   "Letter and Word",
+   "अक्षर र शब्द"
+  ],
+  "help": [
+   "Tap one card on each side to make a pair.",
+   "दुवैतिरबाट एक-एक कार्ड थिचेर जोडी मिलाऊ।"
+  ],
+  "pairs": [
+   [
+    [
+     "क",
+     "क"
+    ],
+    [
+     "🪷 कमल",
+     "🪷 कमल"
+    ]
+   ],
+   [
+    [
+     "म",
+     "म"
+    ],
+    [
+     "🐟 माछा",
+     "🐟 माछा"
+    ]
+   ],
+   [
+    [
+     "घ",
+     "घ"
+    ],
+    [
+     "🏠 घर",
+     "🏠 घर"
+    ]
+   ],
+   [
+    [
+     "ब",
+     "ब"
+    ],
+    [
+     "🐐 बाख्रा",
+     "🐐 बाख्रा"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "nep-sort",
+  "subject": "nepali",
+  "level": 2,
+  "type": "sorting",
+  "title": [
+   "Vowel or Consonant",
+   "स्वर कि व्यञ्जन"
+  ],
+  "help": [
+   "Pick a thing, then tap its group.",
+   "एउटा वस्तु छान, अनि त्यसको समूह थिच।"
+  ],
+  "bins": [
+   [
+    "Vowel",
+    "स्वर"
+   ],
+   [
+    "Consonant",
+    "व्यञ्जन"
+   ]
+  ],
+  "items": [
+   {
+    "label": [
+     "अ",
+     "अ"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "क",
+     "क"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "इ",
+     "इ"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "म",
+     "म"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "उ",
+     "उ"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "त",
+     "त"
+    ],
+    "bin": 1
+   }
+  ]
+ },
+ {
+  "id": "nep-quiz",
+  "subject": "nepali",
+  "level": 2,
+  "type": "quiz",
+  "title": [
+   "Matra Magic",
+   "मात्राको जादु"
+  ],
+  "help": [
+   "Tap the right answer.",
+   "सही उत्तर थिच।"
+  ],
+  "questions": [
+   {
+    "q": [
+     "क + ा = ?",
+     "क + ा = ?"
+    ],
+    "options": [
+     [
+      "कि",
+      "कि"
+     ],
+     [
+      "का",
+      "का"
+     ],
+     [
+      "कु",
+      "कु"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "क with आकार makes का.",
+     "क मा आकार लाग्दा का हुन्छ।"
+    ]
+   },
+   {
+    "q": [
+     "म + ि = ?",
+     "म + ि = ?"
+    ],
+    "options": [
+     [
+      "मि",
+      "मि"
+     ],
+     [
+      "मी",
+      "मी"
+     ],
+     [
+      "मे",
+      "मे"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "The short इ matra makes मि.",
+     "ह्रस्व इकार लाग्दा मि हुन्छ।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nep-pattern",
+  "subject": "nepali",
+  "level": 2,
+  "type": "pattern",
+  "title": [
+   "Letter Order",
+   "वर्ण क्रम"
+  ],
+  "help": [
+   "What comes next?",
+   "अब के आउँछ?"
+  ],
+  "rounds": [
+   {
+    "seq": [
+     "क",
+     "ख",
+     "ग"
+    ],
+    "options": [
+     "च",
+     "घ",
+     "ङ"
+    ],
+    "answer": 1,
+    "hint": [
+     "Say the letters: क ख ग…",
+     "भन: क ख ग…"
+    ]
+   },
+   {
+    "seq": [
+     "१",
+     "२",
+     "३"
+    ],
+    "options": [
+     "४",
+     "५",
+     "६"
+    ],
+    "answer": 0,
+    "hint": [
+     "Count in Nepali.",
+     "नेपालीमा गन।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "nep-word",
+  "subject": "nepali",
+  "level": 3,
+  "type": "word",
+  "title": [
+   "Build a Word",
+   "शब्द बनाऊ"
+  ],
+  "help": [
+   "Tap the letters in order.",
+   "अक्षरहरू क्रमैसँग थिच।"
+  ],
+  "words": [
+   {
+    "clue": [
+     "🪷 A flower",
+     "🪷 एउटा फूल"
+    ],
+    "units": [
+     "क",
+     "म",
+     "ल"
+    ]
+   },
+   {
+    "clue": [
+     "📕 You read it",
+     "📕 यो पढिन्छ"
+    ],
+    "units": [
+     "कि",
+     "ता",
+     "ब"
+    ]
+   },
+   {
+    "clue": [
+     "🏫 Where we study",
+     "🏫 हामी पढ्ने ठाउँ"
+    ],
+    "units": [
+     "वि",
+     "द्या",
+     "ल",
+     "य"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eng-match",
+  "subject": "english",
+  "level": 1,
+  "type": "matching",
+  "title": [
+   "Big and Small Letters",
+   "ठूला र साना अक्षर"
+  ],
+  "help": [
+   "Tap one card on each side to make a pair.",
+   "दुवैतिरबाट एक-एक कार्ड थिचेर जोडी मिलाऊ।"
+  ],
+  "pairs": [
+   [
+    [
+     "A",
+     "A"
+    ],
+    [
+     "a",
+     "a"
+    ]
+   ],
+   [
+    [
+     "B",
+     "B"
+    ],
+    [
+     "b",
+     "b"
+    ]
+   ],
+   [
+    [
+     "D",
+     "D"
+    ],
+    [
+     "d",
+     "d"
+    ]
+   ],
+   [
+    [
+     "G",
+     "G"
+    ],
+    [
+     "g",
+     "g"
+    ]
+   ]
+  ]
+ },
+ {
+  "id": "eng-word",
+  "subject": "english",
+  "level": 1,
+  "type": "word",
+  "title": [
+   "Spell It",
+   "हिज्जे मिलाऊ"
+  ],
+  "help": [
+   "Tap the letters in order.",
+   "अक्षरहरू क्रमैसँग थिच।"
+  ],
+  "words": [
+   {
+    "clue": [
+     "🐱",
+     "🐱"
+    ],
+    "units": [
+     "C",
+     "A",
+     "T"
+    ]
+   },
+   {
+    "clue": [
+     "☀️",
+     "☀️"
+    ],
+    "units": [
+     "S",
+     "U",
+     "N"
+    ]
+   },
+   {
+    "clue": [
+     "🐸",
+     "🐸"
+    ],
+    "units": [
+     "F",
+     "R",
+     "O",
+     "G"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eng-quiz",
+  "subject": "english",
+  "level": 2,
+  "type": "quiz",
+  "title": [
+   "First Sounds",
+   "पहिलो ध्वनि"
+  ],
+  "help": [
+   "Tap the right answer.",
+   "सही उत्तर थिच।"
+  ],
+  "questions": [
+   {
+    "q": [
+     "Which word starts with B?",
+     "कुन शब्द B बाट सुरु हुन्छ?"
+    ],
+    "options": [
+     [
+      "Ball",
+      "Ball"
+     ],
+     [
+      "Cat",
+      "Cat"
+     ],
+     [
+      "Dog",
+      "Dog"
+     ]
+    ],
+    "answer": 0,
+    "why": [
+     "Ball starts with B.",
+     "Ball को पहिलो अक्षर B हो।"
+    ]
+   },
+   {
+    "q": [
+     "I ___ a student.",
+     "I ___ a student."
+    ],
+    "options": [
+     [
+      "is",
+      "is"
+     ],
+     [
+      "am",
+      "am"
+     ],
+     [
+      "are",
+      "are"
+     ]
+    ],
+    "answer": 1,
+    "why": [
+     "We say: I am.",
+     "I सँग am आउँछ।"
+    ]
+   }
+  ]
+ },
+ {
+  "id": "eng-sort",
+  "subject": "english",
+  "level": 3,
+  "type": "sorting",
+  "title": [
+   "Noun or Verb",
+   "नाम कि क्रिया"
+  ],
+  "help": [
+   "Pick a thing, then tap its group.",
+   "एउटा वस्तु छान, अनि त्यसको समूह थिच।"
+  ],
+  "bins": [
+   [
+    "Noun",
+    "नाम"
+   ],
+   [
+    "Verb",
+    "क्रिया"
+   ]
+  ],
+  "items": [
+   {
+    "label": [
+     "apple",
+     "apple"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "run",
+     "run"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "school",
+     "school"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "jump",
+     "jump"
+    ],
+    "bin": 1
+   },
+   {
+    "label": [
+     "tiger",
+     "tiger"
+    ],
+    "bin": 0
+   },
+   {
+    "label": [
+     "sing",
+     "sing"
+    ],
+    "bin": 1
+   }
+  ]
+ },
+ {
+  "id": "eng-pattern",
+  "subject": "english",
+  "level": 2,
+  "type": "pattern",
+  "title": [
+   "Alphabet Hop",
+   "वर्णमाला उफ्राइ"
+  ],
+  "help": [
+   "What comes next?",
+   "अब के आउँछ?"
+  ],
+  "rounds": [
+   {
+    "seq": [
+     "A",
+     "B",
+     "C"
+    ],
+    "options": [
+     "E",
+     "D",
+     "F"
+    ],
+    "answer": 1,
+    "hint": [
+     "Sing the alphabet.",
+     "वर्णमाला गाऊ।"
+    ]
+   },
+   {
+    "seq": [
+     "A",
+     "C",
+     "E"
+    ],
+    "options": [
+     "G",
+     "F",
+     "H"
+    ],
+    "answer": 0,
+    "hint": [
+     "Skip one letter each time.",
+     "हरेक पटक एक अक्षर छोड।"
+    ]
+   }
+  ]
+ }
+]
