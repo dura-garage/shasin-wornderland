@@ -1,0 +1,62 @@
+[
+ {
+  "id": "math",
+  "title": [
+   "Math Kingdom",
+   "गणित राज्य"
+  ],
+  "icon": "🏰",
+  "mascot": "🦉",
+  "color": "#8b7cf6"
+ },
+ {
+  "id": "science",
+  "title": [
+   "Science Lab",
+   "विज्ञान प्रयोगशाला"
+  ],
+  "icon": "🧪",
+  "mascot": "🤖",
+  "color": "#71c9f8"
+ },
+ {
+  "id": "physics",
+  "title": [
+   "Physics Playground",
+   "भौतिक खेलमैदान"
+  ],
+  "icon": "🎡",
+  "mascot": "🐒",
+  "color": "#ffa45c"
+ },
+ {
+  "id": "biology",
+  "title": [
+   "Biology Garden",
+   "जीव बगैँचा"
+  ],
+  "icon": "🌳",
+  "mascot": "🐝",
+  "color": "#6fd09b"
+ },
+ {
+  "id": "nepali",
+  "title": [
+   "Nepali Lok",
+   "नेपाली लोक"
+  ],
+  "icon": "🏔️",
+  "mascot": "🐼",
+  "color": "#ff83a8"
+ },
+ {
+  "id": "english",
+  "title": [
+   "English Adventure",
+   "अङ्ग्रेजी यात्रा"
+  ],
+  "icon": "🗺️",
+  "mascot": "🦊",
+  "color": "#ffd55c"
+ }
+]
